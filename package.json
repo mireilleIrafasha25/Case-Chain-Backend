@@ -8,8 +8,8 @@
     "node": "20.16.0"
   },
   "scripts": {
-    "start": "node --experimental-json-modules index.js",
-    "dev": "nodemon index.js"
+    "start": "node init && node --experimental-json-modules index.js",
+    "dev": "node init && nodemon index.js"
   },
   "keywords": [],
   "author": "",
